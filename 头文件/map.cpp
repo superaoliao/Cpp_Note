@@ -5,6 +5,8 @@ m["apple"] = 5;
 m["cherry"] = 1;
 m.insert({"date", 7});
 for (auto& p : m) cout << p.first << "=" << p.second << ' ';
+//first为前一个key的遍历，second为后一个值的遍历
+//auto p（无&）	正确	但会拷贝每个 pair，效率略低
 
 
 //结果apple=5 banana=3 cherry=1 date=7
